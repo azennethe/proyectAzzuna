@@ -1,115 +1,218 @@
-# Miscellaneous
+# ================================================
+# 🚀 UNIVERSAL GITIGNORE PARA FLUTTER + DART
+# ================================================
+
+# --- 📦 ARCHIVOS TEMPORALES Y VARIOS ---
 *.class
 *.log
 *.pyc
 *.swp
+*.tmp
+*.bak
+*.orig
 .DS_Store
 .atom/
 .buildlog/
 .history
 .svn/
 migrate_working_dir/
+Thumbs.db
 
-# IntelliJ related
+# --- 🧠 IDEs ---
+# IntelliJ / Android Studio
 *.iml
 *.ipr
 *.iws
-.idea/*
+.idea/
 
-# Visual Studio Code related
-.classpath
-.project
-.settings/
-.vscode/*
+# VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
 
-# packages file containing multi-root paths
-.packages.generated
-
-# Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
+# --- ⚙️ DART / FLUTTER ---
 .dart_tool/
-.flutter-plugins
-.flutter-plugins-dependencies
 .packages
 .pub-cache/
 .pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+.fvm/
 build/
+coverage/
+test_output/
+*.dart.js
+*.info.json
+*.dill
+*.tmp
+*.lock
+doc/api/
+lib/generated_plugin_registrant.dart
+
+# --- 📱 ANDROID ---
+android/.gradle/
+android/captures/
+android/local.properties
+android/key.properties
+android/.idea/
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/**/gradle-wrapper.jar
+android/app/google-services.json
+*.jks
+**/android/app/src/debug/
+**/android/app/src/profile/
+**/android/app/src/release/
+
+# --- 🍎 iOS / XCODE ---
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Generated.xcconfig
+ios/Flutter/app.flx
+ios/Flutter/app.zip
+ios/Flutter/flutter_export_environment.sh
+ios/ServiceDefinitions.json
+ios/Runner/GeneratedPluginRegistrant.*
+ios/DerivedData/
+ios/.generated/
+ios/.last_build_id
+ios/.vagrant/
+ios/*.xcworkspace/
+ios/*.xcuserstate
+ios/*.moved-aside
+ios/.idea/
+*.mode1v3
+*.mode2v3
+*.pbxuser
+*.perspectivev3
+*.xccheckout
+*.xcuserdatad
+*.xcscmblueprint
+*.xcuserstate
+
+# --- 💻 DESKTOP BUILDS ---
+# macOS
+macos/Pods/
+macos/.symlinks/
+macos/Flutter/ephemeral/
+macos/Flutter/GeneratedPluginRegistrant.swift
+macos/build/
+macos/DerivedData/
+macos/.idea/
+
+# Windows
+windows/flutter/
+windows/runner/GeneratedPluginRegistrant.*
+windows/build/
+windows/.vs/
+
+# Linux
+linux/flutter/
+linux/build/
+linux/runner/GeneratedPluginRegistrant.*
+
+# --- 🌐 WEB ---
+web/.dart_tool/
+web/.flutter-plugins
+web/.flutter-plugins-dependencies
+web/flutter.js
+web/generated_plugin_registrant.dart
+build/web/
+
+# --- 📁 ASSETS ---
+assets/images/.thumbnails/
+assets/temp/
+assets/cache/
+*.mp3
+*.wav
+*.ogg
+*.gif
+*.DS_Store
+
+# --- 🔐 CONFIGURACIONES PRIVADAS ---
+.env
+.env.local
+.env.development
+.env.production
+firebase_options.dart
+supabase_credentials.json
+supabase/.temp/
+supabase/.env
+supabase/config.json
+*.pem
+*.key
+*.p12
+*.crt
+
+# --- 🤖 LLM / AI CONFIGS ---
+ai_models/
+checkpoints/
+logs/
+outputs/
+notebooks/
+__pycache__/
+model_cache/
+*.ckpt
+*.pt
+*.safetensors
+
+# --- 🧩 MISCELÁNEOS DE TERCEROS ---
+# FVM (Flutter Version Manager)
+.fvm/flutter_sdk
+.fvm/cache/
+.fvm/versions/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+
+# Supabase
+supabase/migrations/
+supabase/seed.sql
+supabase/.branches/
+
+# --- 🔍 EXCEPCIONES ---
+!.idea/codeStyles/
+!.idea/dictionaries/
+!.idea/runConfigurations/
+!/ios/default.mode1v3
+!/ios/default.mode2v3
+!/ios/default.pbxuser
+!/ios/default.perspectivev3
+
+# --- 🌍 LOCALIZACIÓN ---
+lib/l10n/gen/
+
+# --- 🧪 TESTS Y COBERTURA ---
+coverage/
+test_reports/
+test_driver/
+integration_test/driver.*
+test_results.json
+
+# --- 💬 LOGS Y TRAZAS ---
+*.log
+*.trace
+*.out
+*.err
+*.pid
+
+# --- 🎨 IMÁGENES TEMPORALES DE FLUTTER ---
 flutter_*.png
 linked_*.ds
 unlinked.ds
 unlinked_spec.ds
-.fvm/
 
-# Android related
-**/android/**/gradle-wrapper.jar
-**/android/.gradle
-**/android/captures/
-**/android/local.properties
-**/android/**/GeneratedPluginRegistrant.java
-**/android/key.properties
-**/android/.idea/
-**/android/app/debug
-**/android/app/profile
-**/android/app/release
-*.jks
-
-# iOS/XCode related
-**/ios/**/*.mode1v3
-**/ios/**/*.mode2v3
-**/ios/**/*.moved-aside
-**/ios/**/*.pbxuser
-**/ios/**/*.perspectivev3
-**/ios/**/*sync/
-**/ios/**/.sconsign.dblite
-**/ios/**/.tags*
-**/ios/**/.vagrant/
-**/ios/**/DerivedData/
-**/ios/**/Icon?
-**/ios/**/Pods/
-**/ios/**/.symlinks/
-**/ios/**/profile
-**/ios/**/xcuserdata
-**/ios/.generated/
-**/ios/Flutter/App.framework
-**/ios/Flutter/Flutter.framework
-**/ios/Flutter/Flutter.podspec
-**/ios/Flutter/Generated.xcconfig
-**/ios/Flutter/app.flx
-**/ios/Flutter/app.zip
-**/ios/Flutter/.last_build_id
-**/ios/Flutter/flutter_assets/
-**/ios/Flutter/flutter_export_environment.sh
-**/ios/ServiceDefinitions.json
-**/ios/Runner/GeneratedPluginRegistrant.*
-
-# Coverage
-coverage/
-
-# Submodules
+# --- 🔄 OTROS ---
+.packages.generated
 packages/**/pubspec.lock
-
-# Web related
-lib/generated_plugin_registrant.dart
-
-# Symbolication related
-app.*.symbols
-
-# Obfuscation related
-app.*.map.json
-
-# Exceptions to the above rules.
-!**/ios/**/default.mode1v3
-!**/ios/**/default.mode2v3
-!**/ios/**/default.pbxuser
-!**/ios/**/default.perspectivev3
-!/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
-!/dev/ci/**/Gemfile.lock
-!.vscode/extensions.json
-!.vscode/launch.json
-!.idea/codeStyles/
-!.idea/dictionaries/
-!.idea/runConfigurations/
-
-# Generated l10n files
-lib/l10n/gen/
